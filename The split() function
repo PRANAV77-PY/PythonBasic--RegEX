@@ -1,0 +1,9 @@
+import re
+
+#Split the string at every white-space charcter:
+
+txt = 'The rain in spain'
+
+x = re.split("\s",txt)
+
+print(x)
